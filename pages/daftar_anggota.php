@@ -26,7 +26,7 @@ if(!$result) {
         <div class="card-body">
   <div class="container mt-4">
         <h1>Daftar Data Anggota</h1>
-        <a href="index.php?hal=tambah_buku" class="btn btn-primary mb-3">Tambah Anggota</a>
+        <a href="index.php?hal=tambah_anggota" class="btn btn-primary mb-3">Tambah Anggota</a>
         <table class="table table-striped">
             <thead>
                 <tr>

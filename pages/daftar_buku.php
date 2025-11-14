@@ -59,8 +59,8 @@ if ($result_kategori) {
                                 <td ><?php echo $no ?></td>
                                 <td>
                                     
-                                  <div class="d-flex align-items-center">
-                                        <?php if (!empty($row['cover_buku'])) : ?>
+                                <div class="d-flex align-items-center">
+                                     <?php if (!empty($row['cover_buku'])) : ?>
                                             <img src="uploads/buku/<?php echo $row['cover_buku']; ?>" 
                                                 alt="Cover Buku" 
                                                 width="50" height="70" 
@@ -77,6 +77,7 @@ if ($result_kategori) {
                                         </div>
                                     </div>
                                 </td>
+
                                 <td>
                                     <?php
                                     if(isset($kategori_per_buku[$row['id_buku']])) {
